@@ -406,6 +406,7 @@ extension AnimateWidgetExtensions on Widget {
   /// Wraps the target [Widget] in an [Animate] instance, and returns
   /// the instance for chaining calls.
   /// Ex. `myWidget.animate()` is equivalent to `Animate(child: myWidget)`.
+  @widgetFactory
   Animate animate({
     Key? key,
     List<Effect>? effects,
