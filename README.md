@@ -171,13 +171,15 @@ to create a global collection of effects that are used throughout your app and
 updated in one place. This is also useful for design systems.
 
 ``` dart
-MyGlobalEffects.transitionIn = <Effect>[
-  FadeEffect(duration: 100.ms, curve: Curves.easeOut),
-  ScaleEffect(begin: 0.8, curve: Curves.easeIn)
-]
+class MyGlobalEffects {
+  static final transitionIn = <Effect>[
+    FadeEffect(duration: 100.ms, curve: Curves.easeOut),
+    const ScaleEffect(begin: Offset(0.8, 0.8), curve: Curves.easeIn),
+  ];
+}
 
-// then:
-Text('Hello').animate(effects: MyGlobalEffects.transitionIn)
+Widget greeting() =>
+    const Text('Hello').animate(effects: MyGlobalEffects.transitionIn);
 ```
 
 

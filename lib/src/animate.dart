@@ -25,7 +25,7 @@ import '../flutter_animate.dart';
 /// ```
 /// List<Effect> transitionIn = [
 ///   FadeEffect(duration: 100.ms, curve: Curves.easeOut),
-///   ScaleEffect(begin: 0.8, curve: Curves.easeIn)
+///   const ScaleEffect(begin: Offset(0.8, 0.8), curve: Curves.easeIn),
 /// ];
 /// // then:
 /// Animate(child: foo, effects: transitionIn)
